@@ -19,13 +19,13 @@ app.set("port",process.env.PORT || 3000);
 var productList = [];
 
 productList = [
-  product(,"Football",,25),
-  product(,"Surf Board",, 179),
-  product(,"Running Shoes",,95)
+  product(null,"Football",null,25),
+  product(null,"Surf Board",null, 179),
+  product(null,"Running Shoes",null,95)
 ]
 
 app.get('/', function(req, res){
-  res.render('home');
+  res.render('list',{list : productList});
 });
 
 // 404 catch-all handler (middleware)
