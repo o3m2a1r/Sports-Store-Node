@@ -1,7 +1,7 @@
 {
-  "name": "Sporsts Store",
+  "name": "Sports-Store",
   "version": "1.0.0",
-  "description": "Sporsts Store using node",
+  "description": "Sports Store using node",
   "main": "main.js",
   "scripts": {
     "test": "start",
@@ -9,14 +9,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/o3m2a1r/Sporsts-Store-Node.git"
+    "url": "git+https://github.com/o3m2a1r/Sports-Store-Node.git"
   },
   "author": "omar",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/o3m2a1r/Sporsts-Store-Node/issues"
+    "url": "https://github.com/o3m2a1r/Sports-Store-Node/issues"
   },
-  "homepage": "https://github.com/o3m2a1r/Sporsts-Store-Node#readme",
+  "homepage": "https://github.com/o3m2a1r/Sports-Store-Node#readme",
   "dependencies": {
     "body-parser": "^1.0.0",
     "express": "4.x",
