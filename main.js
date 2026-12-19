@@ -10,9 +10,19 @@ var handlebars = require('express-handlebars')
 app.engine('handlebars',handlebars.engine);
 app.set('view engine', 'handlebars');
 
+var product = require('./models/product.js').product;
+
 app.use(express.static(__dirname + '/public'));
 
 app.set("port",process.env.PORT || 3000);
+
+var productList = [];
+
+productList = [
+  product(,"Football",,25),
+  product(,"Surf Board",, 179),
+  product(,"Running Shoes",,95)
+]
 
 app.get('/', function(req, res){
   res.render('home');
