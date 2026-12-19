@@ -1,7 +1,7 @@
 {
-  "name": "new-project",
+  "name": "Sporsts Store",
   "version": "1.0.0",
-  "description": "node.js project",
+  "description": "Sporsts Store using node",
   "main": "main.js",
   "scripts": {
     "test": "start",
@@ -9,14 +9,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/o3m2a1r/node-template.git"
+    "url": "git+https://github.com/o3m2a1r/Sporsts-Store-Node.git"
   },
   "author": "omar",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/o3m2a1r/node-template/issues"
+    "url": "https://github.com/o3m2a1r/Sporsts-Store-Node/issues"
   },
-  "homepage": "https://github.com/o3m2a1r/node-template#readme",
+  "homepage": "https://github.com/o3m2a1r/Sporsts-Store-Node#readme",
   "dependencies": {
     "body-parser": "^1.0.0",
     "express": "4.x",
